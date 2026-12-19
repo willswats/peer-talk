@@ -13,7 +13,7 @@ importers:
         version: 5.0.6
       emoji-picker-element:
         specifier: ^1.29.1
-        version: 1.30.0
+        version: 1.30.2
       express:
         specifier: ^5.2.1
         version: 5.3.0
@@ -849,8 +849,8 @@ packages:
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
-  emoji-picker-element@1.30.0:
-    resolution: {integrity: sha512-np3TpZdaUds3k+mb+uPssnqifDjOSo9ZMzFl/xqLif4qPEZXCgtzuz2AmgP1KBmptOAmxUURJnzK/l14qHuF4A==}
+  emoji-picker-element@1.30.2:
+    resolution: {integrity: sha512-NbFJJOV/wQW57PO1FlaucPL6jtNXbJ97qP5j8nLMFFUoMyZgNmDW778oLg0xo3ufc30GhzmCtGYkkPZdy03xWA==}
 
   encodeurl@2.0.3:
     resolution: {integrity: sha512-mIteYONiEfc4xWf2F1WXovh1c8npzS00vNeiUPdwFF+QlVJni+gNvpQltLMQhob8rew/bWWc/bGTuUr0EUGt0w==}
@@ -2486,7 +2486,7 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  emoji-picker-element@1.30.0: {}
+  emoji-picker-element@1.30.2: {}
 
   encodeurl@2.0.3: {}
 
